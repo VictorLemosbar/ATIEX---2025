@@ -1,0 +1,26 @@
+,Data,Produto,Região,Quantidade_vendas,Valor_total_R$,Status_entrega
+0,2024/08/01,Monitor Ultrawide,Sudeste,5,15000.0,Entregue
+1,XXXX/XX/XX ,Monitor,Rio grande do norte,10,3000.0,Pendente
+2,2024/08/04,Mouse Gamer,Sul,25,2.5,Entregue
+3,2024/08/05,Notebook Pro,Sul,5,750.0,Cancelado
+4,2024/03/03,Monitor Ultrawide,Sudeste,3,9000.0,Entregue
+5,2024/09/09,Monitor,Nordeste,0,7992.0,Entregue
+6,2024/08/08,Mouse Gamer,Centro oeste,5,2000.0,Entregue
+7,2024/08/09,Mouse Gamer,Sul,0,3444.0,Cancelado
+8,2024/03/03,Monitor,Sul,5,250.0,Entregue
+9,2024/08/11,Notebook Pro,Sudeste,3,1800.0,Pendente
+10,2024/02/01,Monitor Ultrawide,Sudeste,9,12000.0,Pendente
+11,13/08/2024,Notebook Pro,Rio grande do norte,6,5994.0,Pendente
+12,2024/01/03,Cabo de Rede,Sul,1,6000.0,Pendente
+13,2024/08/15,Monitor,Centro oeste,7,700.0,Entregue
+14,2024/01/03,Monitor,Norte,10,1000.0,Cancelado
+15,2024/01/03,Notebook Pro,Sul,15,12500.0,Entregue
+16,17/08/2024,Monitor Ultrawide,Sul,8,4.5,Cancelado
+17,2024/05/09,Cabo de Rede,Sudeste,4,800.0,Pendente
+18,2024/07/19,Monitor,Centro oeste,2,450.0,Cancelado
+19,20/08/2024,Mouse Gamer,Norte,0,150.0,Entregue
+20,2024/08/21,Monitor Ultrawide,Rio grande do norte,0,3444.0,Cancelado
+21,2024/03/03,Roteador,Nordeste,0,1000.0,Entregue
+22,2024/08/23,Notebook Pro,Sudeste,9,3596.0,Pendente
+23,2024/03/03,Monitor,Sul,5,900.0,Cancelado
+24,2024/08/25,Nan,Sul,7,7000.0,Entregue

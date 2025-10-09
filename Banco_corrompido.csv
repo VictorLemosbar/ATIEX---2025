@@ -1,0 +1,26 @@
+,Data,Produto,Região,Quantidade_vendas,Valor_total_R$,Status_entrega
+0,2024/08/01,Monitor Ultrawide,Sudeste,5,15000,Entregue
+1,XXXX/XX/XX ,#####,NE,10,3000.00,
+2,2024/08/04,&&&&&&,,Errorrrrrr,2.5,ENtregue
+3,2024/08/05,Notebook Pro,&&,&,750,Cancelado
+4,XXXX/XX/XX,Monitor Ultrawide,Sudeste,3,9000,Entregue
+5,Errorrrrr,#####,NO,#,7992,-
+6,2024/08/08,&&&&&&,#####,&,1,-
+7,2024/08/09,&&&&&&,&&,zero,NaN,Cancelado
+8,XXXX/XX/XX,#####,&&,-5,250,-
+9,2024/08/11,Notebook Pro,Sudeste,sddg,1800,
+10,Errorrrrrr,Monitor Ultrawide,Sudeste,ajsjd,12000,
+11,13/08/2024,Notebook Pro,NE,6,5994.00,
+12,-,Errorrrrrrr,SUL,1,6000.00,
+13,2024/08/15,#####,#####,7,700,Entregue
+14,-,#####,Norte,10,1000,cancelado
+15,-,Notebook Pro,,15,12500,ENTREGUE
+16,17/08/2024,Monitor Ultrawide,SUL,8,4.5,Cancelado
+17,Errorrrrrrr,Errorrrrrrr,Sudeste,Errorrrrrrr,800,
+18,2024/07/19,#####,#####,-2,450,XX
+19,20/08/2024,&&&&&&,Norte,zero,150.00,ENtregue
+20,2024/08/21,Monitor Ultrawide,NE,#,NaN,XX
+21,XXXX/XX/XX,NaN,NO,zero,1000,Entregue
+22,2024/08/23,Notebook Pro,Sudeste,9,3596.00,
+23,XXXX/XX/XX,#####,&&,&,900,XX
+24,2024/08/25,Nan,SUL,abc,sete mil,Entregue
