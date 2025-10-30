@@ -79,6 +79,7 @@ df_dados['Quantidade_vendas']  =  (
 
 #----------------------------------------------------------#
 
+#Corrigir a coluna Status_entrega
 df_dados['Status_entrega'] = (
     df_dados['Status_entrega']
     .str.strip()
@@ -91,7 +92,7 @@ df_dados['Status_entrega'] = (
 
 #----------------------------------------------------------#
 
-
+#Corrigir a coluna Região
 df_dados['Região'] = (
     df_dados["Região"]
     .replace("#####", "Centro Oeste")
@@ -105,6 +106,7 @@ df_dados['Região'] = (
 
 #----------------------------------------------------------#
 
+#Corrigir a coluna Produto
 df_dados['Produto'] = (
     df_dados['Produto']
     .replace('#####', "Monitor")
@@ -116,7 +118,7 @@ df_dados['Produto'] = (
 
 #----------------------------------------------------------#
 
-
+#Corrigir a coluna Data
 df_dados['Data'] = (
     df_dados['Data']
     .replace('-', '2024/01/03')
